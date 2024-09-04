@@ -1,6 +1,9 @@
 Welcome to the etf_blinky wiki!
 
 # TODO
+- Test MIC + ADC
+- Order TH components + bags for every student.
+- Order AAA batteries + holders
 - Switch over from premake to Cmake :(
 
 # Requirements
